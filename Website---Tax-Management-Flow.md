@@ -3,10 +3,10 @@
 
 Basics four steps in TaxCloud Process:
 
-**1) ADDRESS VERIFICATION (API: VerifyAddress): **
+**1) ADDRESS VERIFICATION (API: VerifyAddress):**
 	The stores makes sure the address the customer has provided is complete, using either its own verifier or TaxCloud’s API, and sends the verified address to TaxCloud.
 
-API:     https://api.taxcloud.com/1.0/TaxCloud/VerifyAddress
+API:     'https://api.taxcloud.com/1.0/TaxCloud/VerifyAddress'
 
 RESP: 	
 {
@@ -23,7 +23,7 @@ RESP:
 **2) TAX AMOUNT LOOKUP (API: Lookup): **
 	TaxCloud looks up the sales tax amount due for each item the customer is purchasing based on the address provided in step 1. It then lets the store know the total amount of sales tax due on transaction.
 
-API:   https://api.taxcloud.com/1.0/TaxCloud/Lookup
+API:   'https://api.taxcloud.com/1.0/TaxCloud/Lookup'
 
 TICs: Taxability Information Codes
 
@@ -53,7 +53,7 @@ RESP:
 **3) ORDER COMPLETION (APIs: Authorized and Captured; or AutorizedWithCapture): **
 	The store lets TaxCloud know that the customer has completed his or her purchase    and that the store has collected the sales tax due on the transaction.
 
-API:   https://api.taxcloud.com/1.0/TaxCloud/AuthorizedWithCapture
+API:   'https://api.taxcloud.com/1.0/TaxCloud/AuthorizedWithCapture'
 
 RESP:
 {
