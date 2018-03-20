@@ -20,7 +20,7 @@ RESP:
     	"Zip4": "5715"
 }
 
-**2) TAX AMOUNT LOOKUP (API: Lookup): **
+**2) TAX AMOUNT LOOKUP (API: Lookup):**
 	TaxCloud looks up the sales tax amount due for each item the customer is purchasing based on the address provided in step 1. It then lets the store know the total amount of sales tax due on transaction.
 
 API:   'https://api.taxcloud.com/1.0/TaxCloud/Lookup'
@@ -50,7 +50,7 @@ RESP:
 }
 
 
-**3) ORDER COMPLETION (APIs: Authorized and Captured; or AutorizedWithCapture): **
+**3) ORDER COMPLETION (APIs: Authorized and Captured; or AutorizedWithCapture):**
 	The store lets TaxCloud know that the customer has completed his or her purchase    and that the store has collected the sales tax due on the transaction.
 
 API:   'https://api.taxcloud.com/1.0/TaxCloud/AuthorizedWithCapture'
@@ -63,7 +63,7 @@ RESP:
 Means --> ‘SUCCESS’
 
 
-**4) MERCHANDISE RETURNS (APIs: Returned): **
+**4) MERCHANDISE RETURNS (API: Returned):**
 	This step occurs when an order is cancelled or modified after it was completed (after the captured call). Once a return is created through the store’s cart admin panel, the store alerts TaxCloud and  TaxCloud modifies the store’s transaction records accordingly.
 
 API:   Comming Soon...
