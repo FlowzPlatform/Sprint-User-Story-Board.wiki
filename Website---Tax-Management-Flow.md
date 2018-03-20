@@ -73,5 +73,4 @@ Means --> ‘SUCCESS’
 
 API:   Comming Soon...
 
-**ACCESS FOR PLATFORM API**
 
