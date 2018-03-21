@@ -24,7 +24,7 @@ Supplier should be able to upload product images for products.
   [1] product_images/[import_tracker_id]/image_name.jpg
   [2] product_images/[import_tracker_id]/image1_name.jpg
 * after file upload we get cloudinary URL as response. 
-* save this response in image upload CSV data object 
+* save image response URL in image upload CSV data object 
   for example
   `
   {
