@@ -2,7 +2,7 @@
 
 Supplier should be able to upload product images for products.
 
-### ***Flow diagram for Product Image Upload
+# ***Flow diagram for Product Image Upload***
 ![Flow Diagram](https://res.cloudinary.com/flowz/raw/upload/v1521628495/product-doc/Image_Upload.png)
 
 
