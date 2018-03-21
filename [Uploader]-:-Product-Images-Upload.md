@@ -5,7 +5,7 @@ Supplier should be able to upload product images for products.
 ## ***Flow diagram for Product Image Upload***
 ![Flow Diagram](https://res.cloudinary.com/flowz/raw/upload/v1521628495/product-doc/Image_Upload.png)
 
-
+## ***Layouts***
 * In Image upload Tab user can able to Image CSV file with Next and Abort button as below wire-frame
 ![Image Upload](https://res.cloudinary.com/flowz/raw/upload/v1521629913/product-doc/image_upload_1.png)
 * when user click on Next Button Mass file upload option will be appear as below
@@ -13,4 +13,7 @@ Supplier should be able to upload product images for products.
 
 * Reference link for Mass file upload (https://dior.ics.muni.cz/~makub/massupload.html)
 
+## ***Development Part***
+* For file upload use socket
+* use cloudinary api for file upload on cloudincary
 
