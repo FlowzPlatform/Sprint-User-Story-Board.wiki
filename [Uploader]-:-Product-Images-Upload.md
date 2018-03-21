@@ -26,7 +26,7 @@ Supplier should be able to upload product images for products.
 * after file upload we get cloudinary URL as response. 
 * save this response in image upload CSV data object 
   for example
-  {
+  `{
     sku:xyz,
     color_1:red,
     web_image_1:80-67009-frosted.jpg
@@ -36,4 +36,4 @@ Supplier should be able to upload product images for products.
     web_image_2:80-67009-granite.jpg,
     Image_Color_Code_2:'#423322',
     url_2:http://res.cloudinary.com/product_images/[import_tracker_id]/80-67009-granite.jpg
-  }
+  }`
