@@ -19,4 +19,21 @@ Supplier should be able to upload product images for products.
 * List all Images which are available in Image CSV and upload only available files
 * use file upload for socket
 * use cloudinary api for file upload on cloudincary
-
+* when file upload in cloudinary file path should be bind with ImportTrackerId. 
+  for example 
+  [1] product_images/[import_tracker_id]/image_name.jpg
+  [2] product_images/[import_tracker_id]/image1_name.jpg
+* after file upload we get cloudinary URL as response. 
+* save this response in image upload CSV data object 
+  for example
+  {
+    sku:xyz,
+    color_1:red,
+    web_image_1:80-67009-frosted.jpg
+    Image_Color_Code_1:'#423322',
+    url_1:http://res.cloudinary.com/product_images/[import_tracker_id]/80-67009-frosted.jpg,
+    color_2:granite,
+    web_image_2:80-67009-granite.jpg,
+    Image_Color_Code_2:'#423322',
+    url_2:http://res.cloudinary.com/product_images/[import_tracker_id]/80-67009-granite.jpg
+  }
