@@ -7,8 +7,9 @@ Supplier should be able to upload product images for products.
 
 
 * In Image upload Tab user can able to Image CSV file with Next and Abort button as below wire-frame
-![](https://res.cloudinary.com/flowz/raw/upload/v1521629913/product-doc/image_upload_1.png)
+![Image Upload](https://res.cloudinary.com/flowz/raw/upload/v1521629913/product-doc/image_upload_1.png)
 * when user click on Next Button Mass file upload option will be appear as below
+![image upload](https://res.cloudinary.com/flowz/raw/upload/v1521630294/product-doc/Image_upload_2.png)
 
 * Reference link for Mass file upload (https://dior.ics.muni.cz/~makub/massupload.html)
 
