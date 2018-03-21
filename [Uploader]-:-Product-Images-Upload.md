@@ -17,6 +17,6 @@ Supplier should be able to upload product images for products.
 * after Image CSV upload user can click on Next button then Image upload view will be visible with Back button and CSV upload and Field mapping should be hide. so user can able to upload image
 * Click on Back button then Image upload view will be hide with Back button and CSV upload and Field mapping should be visible.
 * List all Images which are available in Image CSV and upload only available files
-* For file upload use socket
+* use file upload for socket
 * use cloudinary api for file upload on cloudincary
 
