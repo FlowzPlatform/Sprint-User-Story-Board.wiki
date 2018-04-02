@@ -34,7 +34,28 @@ and generate Invoice for that PO.
 ### Settings screen and dashboard menu
 - Add a submenu in settings section and categories all the settings (showing in the image as follows)
 - Add Received PO list and raised PO list in the left menu bar (showing in the image as follows)
-- In PO settings section the user can configure the mode of PO generate (manual/auto), set frequency (in case of auto), set PO download formats, add default thank you note in the footer, add shipping process(buyer or seller) etc (There will be more,we will add gradually).
+- In PO settings section the user can configure the mode of PO generate (manual/auto), set frequency (in case of auto), set PO download formats, add default thank you note in the footer, add shipping process(buyer or seller) etc (There will be more, we will add gradually).
 
 ![](http://res.cloudinary.com/flowz/image/upload/v1522627537/crm/documentation_images/POSettings.png)
 
+### PO raised List
+- PO list will be shown in a table format and it will have a view detail mode
+- the fields will be as follows-
+   1. Company Logo (Distributor)
+   2. Company Name (Distributor)
+   3. P.O Generate Date
+   4. P.O. Number #
+   5. To (Supplier Address)
+   6. Ship To
+   7. Qty
+   8. Item (SKU) #
+   9. Product Name
+   10. Product Detail
+   11. Unit Price
+   12. U/M
+   13. Line Total
+   14. Sub Total
+   15. Grand Total
+   16. Status / Track of PO
+
+ 
