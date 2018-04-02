@@ -1,4 +1,4 @@
-## ### ### User should be able to create banner with pages/categories/custom link.![Banner Flow](http://res.cloudinary.com/flowz/image/upload/v1522658931/banner_flow1_jwanfo.jpg)
+## User should be able to create banner with pages/categories/custom link.![Banner Flow](http://res.cloudinary.com/flowz/image/upload/v1522658931/banner_flow1_jwanfo.jpg)
 
 
 
