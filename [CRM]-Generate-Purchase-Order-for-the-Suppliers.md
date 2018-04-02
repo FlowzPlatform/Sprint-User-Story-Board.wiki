@@ -38,6 +38,8 @@ and generate Invoice for that PO.
 
 ![](http://res.cloudinary.com/flowz/image/upload/v1522627537/crm/documentation_images/POSettings.png)
 
+### Settings Revised version
+![](http://res.cloudinary.com/flowz/image/upload/v1522627539/crm/documentation_images/settings.png)
 ### PO raised List
 - PO list will be shown in a table format and it will have a view detail mode
 - the fields will be as follows-
