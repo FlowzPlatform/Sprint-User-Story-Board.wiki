@@ -6,8 +6,8 @@ Supplier should be able to sync his product data on ASI and SAGE portal
 ![Flow Diagram](https://res.cloudinary.com/flowz/image/upload/v1522744830/product-doc/PDM-Data-Sync.png)
 
 ## ***Layouts***
-* In Image upload Tab user can able to Image CSV file with Next and Abort button as below wire-frame
-![Image Upload](https://res.cloudinary.com/flowz/raw/upload/v1521632022/product-doc/image_upload_1.png)
+* supplier can sync as below wire-frame
+![Sync Data](https://res.cloudinary.com/flowz/raw/upload/v1522749556/product-doc/Sync-to-ASI-SAGE.png)
 
 
 ## ***Development Part***
