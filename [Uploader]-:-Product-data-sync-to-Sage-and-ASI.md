@@ -37,10 +37,17 @@ Supplier should be able to sync his product data on ASI and SAGE portal
     {
       "SyncId":"3722194f-e2ae-4948-bd00-b97e1b55458e",
       "userdetails":{
-        "id": "599140556c71d1001c020729",
+        "vid": "599140556c71d1001c020729",
         "fullname": "aakron"
       }
     }
   ]
 }` 
-** worker Part **
+* ** worker Part **
+* worker will get data base on job-Queue Data
+* it will fetch product data based on VID.
+* data will be sync with batch wise for e.g. 10-10 records
+* one by one data will be sync.
+* if record not available on SAGE or ASI new record will be insert otherwise update record.
+* SAGE or ASI platform product available and that record not available in PDM. this record should be deleted or disable
+* update data sync progress in sync table so we will display progress of sync data
