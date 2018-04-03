@@ -15,7 +15,7 @@ Supplier should be able to sync his product data on ASI and SAGE portal
 * After Go Live, Based on Selection Product Data will be sync on particular portal (ASI, SAGE, OR Both)
 * before sync data make entry in Sync Table. for e.g `{sync-on:SAGE,no-product-process:0,created:2018-04-15 10-12-50}`
 * Enter data in job-queue with Sync id in particular job (SAGE-sync-queue or ASI-sync-queue)
-* for e.g `{
+  for e.g `{
   "connection" : {
   "host":"localhost",
     "port": 28015,
@@ -43,4 +43,4 @@ Supplier should be able to sync his product data on ASI and SAGE portal
     }
   ]
 }` 
-* 
+** worker Part **
