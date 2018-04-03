@@ -1,16 +1,14 @@
 1)  Get all Product SKU and Variation using below end point service
-
-Web Service : ProductData
-Endpoint Service : https://services.starline.com/CustomerProductDataService/CustomerProductDataService.svc
-Operation : getProductSellable
-
-Request :
-
-<GetProductSellableRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/">
-  <wsVersion xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/SharedObjects/">1.0.0</wsVersion>
-  <id xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/SharedObjects/">OfficeBeacon</id>
-  <password xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/SharedObjects/">4C399C2B-C4F3-42DF-8EEE-837E31A3755B</password>
-  <isSellable xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/SharedObjects/">1</isSellable>
+    Web Service : ProductData
+    Endpoint Service:https://services.starline.com/CustomerProductDataService/CustomerProductDataService.svc
+    Operation : getProductSellable
+    
+    Request :
+    <GetProductSellableRequest xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/">
+    <wsVersion xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/SharedObjects/">1.0.0</wsVersion>
+    <id xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/SharedObjects/">OfficeBeacon</id>
+    <password xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/SharedObjects/">4C399C2B-C4F3-42DF-8EEE-837E31A3755B</password>
+    <isSellable xmlns="http://www.promostandards.org/WSDL/ProductDataService/1.0.0/SharedObjects/">1</isSellable>
 </GetProductSellableRequest>
 
 Response : 
