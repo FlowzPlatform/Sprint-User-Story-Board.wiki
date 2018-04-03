@@ -1,1 +1,1 @@
-![PromoStandard Doc](http://res.cloudinary.com/flowz/raw/upload/v1522761988/Promostand_fbvsps.docx)
+[doc](http://res.cloudinary.com/flowz/raw/upload/v1522761988/Promostand_fbvsps.docx)![PromoStandard Doc](http://res.cloudinary.com/flowz/raw/upload/v1522761988/Promostand_fbvsps.docx)
