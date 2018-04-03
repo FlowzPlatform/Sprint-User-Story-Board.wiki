@@ -42,7 +42,8 @@ Supplier should be able to sync his product data on ASI and SAGE portal
       }
     }
   ]
-}` 
+}`
+ 
 **worker Part**
 * worker will get data base on job-Queue Data
 * it will fetch product data based on VID.
