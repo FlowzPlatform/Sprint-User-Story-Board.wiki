@@ -11,4 +11,7 @@ Supplier should be able to sync his product data on ASI and SAGE portal
 
 
 ## ***Development Part***
-* after Image CSV upload user can click on Next button then Image upload view will be visible with Back button and CSV upload and Field mapping should be hide. so user can able to upload image
+* Implement worker for ASI and SAGE.
+* After Go Live, Based on Selection Product Data will be sync on particular portal (ASI, SAGE, OR Both)
+* before sync data make entry in Sync Table for e.g 
+* `{sync-on:SAGE,no-product-process:0,created:2018-04-15 10-12-50,}`
