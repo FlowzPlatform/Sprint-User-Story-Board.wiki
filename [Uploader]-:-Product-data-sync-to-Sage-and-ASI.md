@@ -14,4 +14,4 @@ Supplier should be able to sync his product data on ASI and SAGE portal
 * Implement worker for ASI and SAGE.
 * After Go Live, Based on Selection Product Data will be sync on particular portal (ASI, SAGE, OR Both)
 * before sync data make entry in Sync Table for e.g 
-* `{sync-on:SAGE,no-product-process:0,created:2018-04-15 10-12-50,}`
+* `{sync-on:SAGE,no-product-process:0,created:2018-04-15 10-12-50}`
