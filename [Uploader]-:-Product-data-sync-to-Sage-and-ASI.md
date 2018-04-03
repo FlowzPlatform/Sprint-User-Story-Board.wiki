@@ -13,10 +13,8 @@ Supplier should be able to sync his product data on ASI and SAGE portal
 ## ***Development Part***
 * Implement worker for ASI and SAGE.
 * After Go Live, Based on Selection Product Data will be sync on particular portal (ASI, SAGE, OR Both)
-* before sync data make entry in Sync Table for e.g 
-* `{sync-on:SAGE,no-product-process:0,created:2018-04-15 10-12-50}`
+* before sync data make entry in Sync Table. for e.g `{sync-on:SAGE,no-product-process:0,created:2018-04-15 10-12-50}`
 * Enter data in job-queue with Sync id in particular job (SAGE-sync-queue or ASI-sync-queue)
-   
 * for e.g `{
   "connection" : {
   "host":"localhost",
@@ -40,11 +38,9 @@ Supplier should be able to sync his product data on ASI and SAGE portal
       "SyncId":"3722194f-e2ae-4948-bd00-b97e1b55458e",
       "userdetails":{
         "id": "599140556c71d1001c020729",
-        "company": "aakron",
-        "fullname": "aakron",
-        "emailId": "aakron@gmail.com",
-        "password": "$2a$04$MdFwMXNjILyiJE0GorFp7u/j844M/mZaY061i4aGBUN/2fvzOMQpu"
+        "fullname": "aakron"
       }
     }
   ]
 }` 
+* 
