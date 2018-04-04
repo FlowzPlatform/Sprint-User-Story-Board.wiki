@@ -9,4 +9,4 @@ User should be able to upload images to his/her Cloudinary account.
 * Display all the uploaded images(jpeg/jpg/png)
 * Upload all the images to user's Cloudinary account
 
-![flowchart](https://user-images.githubusercontent.com/33310921/37638267-f52d9df2-2c31-11e8-8987-a4745b4f9190.png)
+![flowchart](https://user-images.githubusercontent.com/33310921/37638267-f52d9df2-2c31-11e8-8987-a4745b4f9190.png)(#flowchart)
