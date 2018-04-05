@@ -24,7 +24,7 @@ and generate Invoice for that PO.
 
 ### Manage & Send PO to supplier screen - 
 - An order can generate multiple PO to multiple suppliers.So when someone generates any PO it will fetch the suppliers and the product details info and split them into different cards.(showing in the image as follows)
-- The supplier information fields are editable, Distributor can change the supplier on the fly while generating PO.
+- The supplier information fields are not editable, Distributor cannot change the supplier on the fly while generating PO.Because a product's SKU is exclusive for all the supplier.
 - The fields Showing in the PO list can be edited.(except SKU and Product name/images)
 - The distributor can see the product and order detail in view more section (showing in the image as follows)
 - The distributor can not add a product from here.If he needs to do that he/she can go to the website and generate an order from there.
@@ -72,10 +72,10 @@ and generate Invoice for that PO.
 
  ### PO Generation in Auto mode Mechanism
 
-  In Auto mode, When an order is generated from website end it will check if the distributor has set the mode as Auto or Manual.If Auto, then it will send the PO to the respective Supplier instantly.There will be no scheduler or set time mechanism.
+  In Auto mode, When an order is generated from website end it will check if the distributor has set the mode as Auto or Manual.If Auto, then it will send the PO to the respective Supplier instantly.There will be no scheduler or set time mechanism.**If a distributor Doesn't have CRM then he will not be able to set the configuration of PO  generate mode(Auto/manual).So by default, it will auto-generate the PO.**
  > How to : 
  - From the order generate service's after hook it will call PO generate service and insert data to the PO table and if the mail to supplier sent successfully it will update **is_PO_sent** key to **true** in order list object.We can use this to show the user the status of PO in order list table.
- - To send the PO to a supplier we can use job queue.The job will process managing the data and send mail mechanism to supplier.
+ - To send the PO to a supplier we can use job queue.The job will process managing the data and send mail mechanism to the supplier.
 
 ### Data that need to be saved in PO table (auto/manual)
 
@@ -496,5 +496,11 @@ and generate Invoice for that PO.
   }
 ]
 ```
- 
+ ### PO Generation in Manual mode Mechanism
+ If distributor selects PO generation mode as manual, then the order list's detail view section will have a button to generate PO and after that there will be a manage/edit PO screen just like shown above.
 
+ > How To
+ - When distributer wants to generate PO for any order, it will fetch the order data and generate different cards for the available suppliers with product and shipping and supplier detail.(One order can have multiple PO based on the different products and supplier).
+- In the card qty, shipping date and shipping detail can be editable.
+- The distributor can make a clone of a card where he can split the PO. He can edit the qty and shipping date and shipping address.though the sum of cloned object's total qty should match the actual qty of the order.
+- After sending the PO, the status of **is_PO_sent** key will be updated to **true** in the order list table for that particular order. 
