@@ -513,3 +513,8 @@ and generate Invoice for that PO.
    **format** and the PO id in its params.(e.g.www.crm.flowzdigital.com/purchase_order/2345e_wew3e_sdkls_sdooe_peer4)
  - On clicking the link it will open in a new tab with all the order details(No signup/login process required). The supplier will have an option to deny it or accept and send invoice against that order to the Distributor.
  - The supplier can configure the payment gateway there (stripe/authrize.net/PayPal) and generate an invoice and send to the distributor.If the supplier already configured it before, it will show the list of configuration and he/she can select one from it. An email notification will be generated to the respective distributor.
+
+> How to: Technical Aspects - 
+ - To send the PO via Email(Auto or manual mode), will use vmail API. The email will contain Distributer's name and address.
+
+TBC...
