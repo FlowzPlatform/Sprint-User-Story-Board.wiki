@@ -77,6 +77,15 @@ and generate Invoice for that PO.
  - From the order generate service's after hook it will call PO generate service and insert data to the PO table and if the mail to supplier sent successfully it will update **is_PO_sent** key to **true** in order list object.We can use this to show the user the status of PO in order list table.
  - To send the PO to a supplier we can use job queue.The job will process managing the data and send mail mechanism to the supplier.
 
+### PO Generation in Manual mode Mechanism
+ If distributor selects PO generation mode as manual, then the order list's detail view section will have a button to generate PO and after that there will be a manage/edit PO screen just like shown above.
+
+ > How To
+ - When distributer wants to generate PO for any order, it will fetch the order data and generate different cards for the available suppliers with product and shipping and supplier detail.(One order can have multiple PO based on the different products and supplier).
+- In the card qty, shipping date and shipping detail can be editable.
+- The distributor can make a clone of a card where he can split the PO. He can edit the qty and shipping date and shipping address.though the sum of cloned object's total qty should match the actual qty of the order.
+- After sending the PO, the status of **is_PO_sent** key will be updated to **true** in the order list table for that particular order.
+
 ### Data that need to be saved in PO table (auto/manual)
 
  The schema for the PO table will be as follows: (Can be change as per requirement)
@@ -496,11 +505,4 @@ and generate Invoice for that PO.
   }
 ]
 ```
- ### PO Generation in Manual mode Mechanism
- If distributor selects PO generation mode as manual, then the order list's detail view section will have a button to generate PO and after that there will be a manage/edit PO screen just like shown above.
-
- > How To
- - When distributer wants to generate PO for any order, it will fetch the order data and generate different cards for the available suppliers with product and shipping and supplier detail.(One order can have multiple PO based on the different products and supplier).
-- In the card qty, shipping date and shipping detail can be editable.
-- The distributor can make a clone of a card where he can split the PO. He can edit the qty and shipping date and shipping address.though the sum of cloned object's total qty should match the actual qty of the order.
-- After sending the PO, the status of **is_PO_sent** key will be updated to **true** in the order list table for that particular order. 
+  
