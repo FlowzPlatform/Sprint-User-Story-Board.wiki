@@ -521,4 +521,8 @@ and generate Invoice for that PO.
  - The supplier can configure payment option there.We will provide a UI to capture his/her Stripe/paypal/authrize.net credential and save it to the database.We can also show an option to select one of the available lists of gateway options that he/she had saved previously.(This process is not mandatory)
  - After the gateway configured and invoice is generated, it will fire an email to the distributor.That email will contain a ```pay now``` button.The distributor can pay using this and the amount will be sent to the account of the supplier.This screen will be needing authentication.On opening, it will fetch the respective PO data and gateway information from the API.
 
+### PO list on the dashboard.
+- In the left menu, the sidebar will add a Purchase Order menu which will contain two submenu i.e. Raised PO and Received PO.
+-  
+
 ![](https://thumbs.dreamstime.com/b/to-be-continued-concept-written-white-board-41480240.jpg)
