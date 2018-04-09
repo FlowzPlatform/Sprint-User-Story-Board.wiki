@@ -516,5 +516,6 @@ and generate Invoice for that PO.
 
 > How to: Technical Aspects - 
  - To send the PO via Email(Auto or manual mode), will use vmail API. The email will contain Distributer's name and address.
+ - The link that will be sent to the supplier will 
 
 ![](https://thumbs.dreamstime.com/b/to-be-continued-concept-written-white-board-41480240.jpg)
