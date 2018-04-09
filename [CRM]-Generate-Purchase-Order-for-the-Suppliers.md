@@ -515,7 +515,10 @@ and generate Invoice for that PO.
  - The supplier can configure the payment gateway there (stripe/authrize.net/PayPal) and generate an invoice and send to the distributor.If the supplier already configured it before, it will show the list of configuration and he/she can select one from it. An email notification will be generated to the respective distributor.
 
 > How to: Technical Aspects - 
- - To send the PO via Email(Auto or manual mode), will use vmail API. The email will contain Distributer's name and address.
- - The link that will be sent to the supplier will 
+ - To send the PO via Email(Auto or manual mode), will use vmail API(required Auth token). The email will contain Distributer's name and address.
+ - The link that will be sent to the supplier will open and show the content without asking for sign-in.To do that we need to create a route with ID outside authenticated routes (in the same level with login.vue/reset-password.vue).If the ID is wrong in the param, it will redirect to not found page.On opening the page it will call an API with the params ID and get the PO data and format it in the page.
+ - The supplier can not edit the order much but he can deny for any reason.If the supplier chooses to deny, we will capture a reason for that and notify distributer via email.
+ - The supplier can configure payment option there.We will provide a UI to capture his/her Stripe/paypal/authrize.net credential and save it to the database.We can also show an option to select one of the available lists of gateway options that he/she had saved previously.(This process is not mandatory)
+ - After the gateway configured and invoice is generated, it will fire an email to the distributor.That email will contain a ```pay now``` button.The distributor can pay using this and the amount will be sent to the account of the supplier.This screen will be needing authentication.On opening, it will fetch the respective PO data and gateway information from the API.
 
 ![](https://thumbs.dreamstime.com/b/to-be-continued-concept-written-white-board-41480240.jpg)
