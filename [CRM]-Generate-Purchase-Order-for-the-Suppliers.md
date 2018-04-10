@@ -6,6 +6,7 @@ As a Distributor,
 - I should be able to send the PO to the supplier by email.
 - I should be able to make payment to the invoice if the supplier issues an invoice against the PO.
 - I should be able to see the list of generated PO and search / sort them.
+- If Distributor dosen't have CRM, PO will not be generated.This feature is only subject to the users who subscribe for CRM.
 
 As a Supplier,
 - I need to receive the email with the generated PO link and I should be able to view it without any
