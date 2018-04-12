@@ -90,6 +90,19 @@ and generate Invoice for that PO.
 
 ### Data that need to be saved in PO table (auto/manual)
 
+  The schema for the PO Settings table will be as follows: (Can be changed as per requirement)
+  ```
+   {
+    po_generate_mode : "auto",
+    thankyou_note : "",
+    distributor_info : "",
+    subscription_id :"",
+    websiteId:"",
+    vid : "",
+    supplierId:"",
+    supplierEmail:""
+    }
+  ```
  The schema for the PO table will be as follows: (Can be changed as per requirement)
   ```[
   {
