@@ -1,4 +1,26 @@
 Publish website should be done with jobqueue.
 
-*Publish from webbuilder*
-- When user Publi
+*Frontend* :
+
+- User should be able to publish website via jobqueue.
+- Check if the given website publish job is currently running or not.
+- If publish job is running, do not allow to publish.
+- If publish job is not running, allow user to publish website.
+- On publish website, store current layouts/pages/partials inside temp directory.
+- Add entry inside jobqueue for publish website.
+
+*Backend*
+
+- Jobqueue runs to do publish website
+- Add website publish functionality via Metalsmith inside Jobqueue process
+- Prepare required Metalsmith file to publish given website
+- Read all files from the temp dir, process through Metalsmith and publish file on destination dir
+- Log all publish process inside a text file
+- Update file count for progress bar display
+- After publishing all files, remove temp dir
+
+*Frontend*
+
+- Show progress bar while file publish Jobqueue is in progress
+- Show notification after Publish process is completed
+- Enable Publish button
