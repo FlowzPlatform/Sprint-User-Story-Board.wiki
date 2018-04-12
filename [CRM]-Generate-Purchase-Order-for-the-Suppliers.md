@@ -95,7 +95,8 @@ and generate Invoice for that PO.
    {
     po_generate_mode : "auto",
     thankyou_note : "",
-    distributor_info : "",
+    distributor_id : "",
+    distributor_email : "",
     subscription_id :"",
     websiteId:"",
     vid : "",
