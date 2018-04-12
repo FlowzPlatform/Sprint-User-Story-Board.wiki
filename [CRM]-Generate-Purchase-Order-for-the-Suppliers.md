@@ -75,7 +75,8 @@ and generate Invoice for that PO.
 
   In Auto mode, When an order is generated from website end it will check if the distributor has set the mode as Auto or Manual.If Auto, then it will send the PO to the respective Supplier instantly.There will be no scheduler or set time mechanism.**If a distributor Doesn't have CRM then he will not be able to set the configuration of PO  generate mode(Auto/manual).So by default, it will auto-generate the PO.**
  > How to : 
- - From the order generate service's after hook it will call PO generate service and insert data to the PO table and if the mail to supplier sent successfully it will update **is_PO_sent** key to **true** in order list object.We can use this to show the user the status of PO in order list table.
+ 
+ - **Where to check the PO settings**: From the order service's after hook, it will call PO generate service and in PO generate service's before hook, It will check the PO settings from PO Settings table.If PO setting is not available for that particular subscription ID, It will assume that user doesn't have CRM module and it will discard the PO generate method else it will insert data to the PO table and if the mail to supplier sent successfully it will update **is_PO_sent** key to **true** in order list object.We can use this to show the user the status of PO in order list table.
  - To send the PO to a supplier we can use job queue.The job will process managing the data and send mail mechanism to the supplier.
 
 ### PO Generation in Manual mode Mechanism
@@ -85,11 +86,11 @@ and generate Invoice for that PO.
  - When distributer wants to generate PO for any order, it will fetch the order data and generate different cards for the available suppliers with product and shipping and supplier detail.(One order can have multiple PO based on the different products and supplier).
 - In the card qty, shipping date and shipping detail can be editable.
 - The distributor can make a clone of a card where he can split the PO. He can edit the qty and shipping date and shipping address.though the sum of cloned object's total qty should match the actual qty of the order.
-- After sending the PO, the status of **is_PO_sent** key will be updated to **true** in the order list table for that particular order.
+- After sending the PO, the status of **is_PO_sent** key will be updated to **true** on the order list table for that particular order.
 
 ### Data that need to be saved in PO table (auto/manual)
 
- The schema for the PO table will be as follows: (Can be change as per requirement)
+ The schema for the PO table will be as follows: (Can be changed as per requirement)
   ```[
   {
     "created_at": "2018-03-26T06:39:31.202Z",
@@ -523,7 +524,8 @@ and generate Invoice for that PO.
  - After the gateway configured and invoice is generated, it will fire an email to the distributor.That email will contain a ```pay now``` button.The distributor can pay using this and the amount will be sent to the account of the supplier.This screen will be needing authentication.On opening, it will fetch the respective PO data and gateway information from the API.
 
 ### PO list on the dashboard.
-- In the left menu, the sidebar will add a Purchase Order menu which will contain two submenu i.e. Raised PO and Received PO.
--  
+- In the left menu, the sidebar will add a Purchase Order menu which will contain two submenus i.e. Raised PO and Received PO.
+-  In the list, we will show the PO list in tables as it is in order-list.In the table row, there will be expanding option to show details of the PO.
+ - there will be download option to download the PO in PDF format.
 
 ![](https://thumbs.dreamstime.com/b/to-be-continued-concept-written-white-board-41480240.jpg)
