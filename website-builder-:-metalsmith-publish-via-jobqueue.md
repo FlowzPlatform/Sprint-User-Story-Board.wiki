@@ -1,6 +1,6 @@
 Publish website should be done with jobqueue.
 
-*Frontend* :
+**Frontend** :
 
 - User should be able to publish website via jobqueue.
 - Check if the given website publish job is currently running or not.
@@ -9,7 +9,7 @@ Publish website should be done with jobqueue.
 - On publish website, store current layouts/pages/partials inside temp directory.
 - Add entry inside jobqueue for publish website.
 
-*Backend*
+**Backend**
 
 - Jobqueue runs to do publish website
 - Add website publish functionality via Metalsmith inside Jobqueue process
@@ -19,7 +19,7 @@ Publish website should be done with jobqueue.
 - Update file count for progress bar display
 - After publishing all files, remove temp dir
 
-*Frontend*
+**Frontend**
 
 - Show progress bar while file publish Jobqueue is in progress
 - Show notification after Publish process is completed
