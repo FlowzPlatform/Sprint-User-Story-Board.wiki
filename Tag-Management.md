@@ -8,8 +8,22 @@ Distributor should be able to add his tag on product data
 ## ***Development Part***
 * Make simple search page for select product.
 * Provide text-box for adding Tag for e.g. https://tucci.me/vue-input-tag/
-* when user submit data it will stored in Elastic-search as child Doc
-* example of storing data like as below 
+* when user submit data it will stored in Rethink-DB collection
+* Submitted Data Id will be set as Data in Job-Queue (Queue Name : ProductTagQueue )  
+
+
+## ***Worker Part***
+* Read data from Job-queue "ProductTagQueue"
+* make request and submit data to Elastic-Search bulk API like as below
+```
+POST /pdm/dist_product/_bulk
+{ "index": { "_id": 101,"_type":"dist_product" , "parent": "101" }}
+{ "tags": ["New Arrival"],"distId": 1002}
+{ "index": { "_id": 102,"_type":"dist_product", "parent": "102" }}
+{ "tags": ["New Arrival"],"distId": 1002}
+```
+
+* Elastic Search storing data like as below 
 ``` 
 Supplier Product Document
 	{
