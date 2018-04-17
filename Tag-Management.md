@@ -22,6 +22,7 @@ POST /pdm/dist_product/_bulk
 { "index": { "_id": 102,"_type":"dist_product", "parent": "102" }}
 { "tags": ["New Arrival"],"distId": 1002}
 ```
+* Here parent is original product id and don't forgot add to distributor id in child data
 
 * Elastic Search storing data like as below 
 ``` 
