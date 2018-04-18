@@ -25,6 +25,12 @@ Publish website should be done with jobqueue.
 - Show notification after Publish process is completed
 - Enable Publish button
 
+User should be able to Cancel process which is currently running.
+
+- While Jobqueue is running a process, show Cancel button besides Publish.
+- On Cancelling process, Stop currently running process
+- Enable Publish button
+
 **Flowchart**
 
 [Flowchart](https://drive.google.com/open?id=1tVjUvuzKwl2UppNzS39IQY6fDUI_ZN66)
