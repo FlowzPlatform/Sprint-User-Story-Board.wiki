@@ -576,4 +576,30 @@ and generate Invoice for that PO.
 ```
 - account_name in stripe / paypal / auth.net will be unique.
 
+### Invoice (Supplier to Distributor) upon PO.
+- While generating an invoice for the PO, the supplier can select a gateway config from the list(which he/she added previously) or add a new one. The selected gateway's credential will be used to make payment from distributor's side.
+- invoice id will be saved as INV_PO_<PO_ID><Order_ID> (IDs will be last 5 digits) [e.g. INV_PO_3245q_w223e]
+- Table name will be `poInvoice`.
+- The fields that will be saved in invoice table are
+``` 
+ PO ID
+ Order Id
+ Supplier ID
+ Supplier Email
+ Distributor ID
+ Distributor Email
+ Invoice ID
+ Invoice generation Date
+ Products Array : [Product detail (array of objects format)]
+ Website Name
+ Website ID
+ Total_Amont
+ Tax
+ Discount(if Any)
+ Due Dateutto
+```
+- These PO invoice data will be saved in RethinkDB. **These invoices will not go to Xero/QB**.
+- Invoice will be sent through Mail to the distributor. It will contain a `Pay Now` Button.
+- In CRM dashboard there will be PO_Invoice segment where distributor will see the list of invoices what he/she has to Pay.
+
 ![](https://thumbs.dreamstime.com/b/to-be-continued-concept-written-white-board-41480240.jpg)
