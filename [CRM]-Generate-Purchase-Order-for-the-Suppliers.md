@@ -540,6 +540,40 @@ and generate Invoice for that PO.
 ### PO list on the dashboard.
 - In the left menu, the sidebar will add a Purchase Order menu which will contain two submenus i.e. Raised PO and Received PO.
 -  In the list, we will show the PO list in tables as it is in order-list.In the table row, there will be expanding option to show details of the PO.
- - there will be download option to download the PO in PDF format.
+ - there will be a download option to download the PO in PDF format.
+
+### Schema for supplier payment information capture
+- When the supplier gets the PO in the mail and opens It, He will have a chance to configure payment gateways and generate an invoice to the distributor for that particular PO.
+
+- The table name to capture payment conf will be `supplierPaymentConfig` . The schema will be as follows
+```
+{
+	"supplier_id": "",
+	"supplier_email": "",
+	"online_payment": {
+		"auth": [{
+			"account_name": "",
+			"Signature_Key": "flowz",
+			"Transaction_Key": "flowz",
+			"isDefault": true,
+			"isDeleted": false
+		}],
+		"paypal": [{
+			"account_name": "",
+			"Client_Id": "hawkeye",
+			"Secret": "black widow",
+			"isDefault": true,
+			"isDeleted": false
+		}],
+		"stripe": [{
+			"account_name": "",
+			"Secret_Key": "hello",
+			"isDefault": true,
+			"isDeleted": false
+		}]
+	}
+}
+```
+- account_name in stripe / paypal / auth.net will be unique.
 
 ![](https://thumbs.dreamstime.com/b/to-be-continued-concept-written-white-board-41480240.jpg)
