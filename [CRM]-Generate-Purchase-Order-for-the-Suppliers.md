@@ -1,7 +1,10 @@
 
-FYI : To run frontend : domainkey=flowzcluster.tk npm run dev (Repo - CRM_Admin_Cum_Finance)
-      To run Backend : RDB_HOST=localhost  RDB_PORT=28015 userDetailURL=http://auth.flowzcluster.tk/api/userdetails MONGODB=mongodb://obdev2:123456789@ds133311.mlab.com:33311/closeoutpromo  baseUrl=http://localhost:3037/ NODE_ENV=dev domainKey=flowzcluster.tk  npm start
+FYI : 
+- `To run frontend :` domainkey=flowzcluster.tk npm run dev (Repo - CRM_Admin_Cum_Finance)
+- `To run Backend :` RDB_HOST=localhost  RDB_PORT=28015 userDetailURL=http://auth.flowzcluster.tk/api/userdetails MONGODB=mongodb://obdev2:123456789@ds133311.mlab.com:33311/closeoutpromo NODE_ENV=dev domainKey=flowzcluster.tk  npm start
 
+- P.S. domainkey in frontend is with small `k`
+- P.S. domainkey in backend is with Caps `K`
 
 
 ###  Purchase Order
