@@ -7,12 +7,12 @@
 
 ## #UPLOADER
 
-Issues Fixed:
+Fixes and Improvements:
 Issue #1
 Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
-Enhancements:
+New Enhancements:
 Feature #1
 Introduced <Feature name> feature, <Detail of the Feature and how to use it>
 Feature #2
@@ -38,12 +38,12 @@ Issue #2
 ## #WEBBUILDER
 
 
-Issues Fixed:
+Fixes and Improvements:
 Issue #1
 Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
-Enhancements:
+New Enhancements:
 Feature #1
 Introduced <Feature name> feature, <Detail of the Feature and how to use it>
 Feature #2
@@ -69,12 +69,12 @@ Issue #2
 
 ## #WEBSITES FEATURE
 
-Issues Fixed:
+Fixes and Improvements:
 Issue #1
 Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
-Enhancements:
+New Enhancements:
 Feature #1
 Introduced <Feature name> feature, <Detail of the Feature and how to use it>
 Feature #2
@@ -98,12 +98,12 @@ Issue #2
 
 ## #CRM & ACCOUNTING
 
-Issues Fixed:
+Fixes and Improvements:
 Issue #1
 Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
-Enhancements:
+New Enhancements:
 Feature #1
 Introduced <Feature name> feature, <Detail of the Feature and how to use it>
 Feature #2
