@@ -7,17 +7,17 @@ Version:
 
 # #UPLOADER
 
-Issues Fixed
+Issues Fixed:
 Issue #1
 Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
-Enhancements
+Enhancements:
 Feature #1
 Introduced <Feature name> feature, <Detail of the Feature and how to use it>
 Feature #2
 
-Known Issues
+Known Issues:
 Issue #1
 Issue #2
 
@@ -31,17 +31,17 @@ Version:
 # #WEBBUILDER
 
 
-Issues Fixed
+Issues Fixed:
 Issue #1
 Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
-Enhancements
+Enhancements:
 Feature #1
 Introduced <Feature name> feature, <Detail of the Feature and how to use it>
 Feature #2
 
-Known Issues
+Known Issues:
 Issue #1
 Issue #2
 
@@ -58,17 +58,17 @@ Version:
 
 # #WEBSITES FEATURE
 
-Issues Fixed
+Issues Fixed:
 Issue #1
 Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
-Enhancements
+Enhancements:
 Feature #1
 Introduced <Feature name> feature, <Detail of the Feature and how to use it>
 Feature #2
 
-Known Issues
+Known Issues:
 Issue #1
 Issue #2
 
@@ -83,16 +83,16 @@ Version:
 
 # #CRM & ACCOUNTING
 
-Issues Fixed
+Issues Fixed:
 Issue #1
 Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
-Enhancements
+Enhancements:
 Feature #1
 Introduced <Feature name> feature, <Detail of the Feature and how to use it>
 Feature #2
 
-Known Issues
+Known Issues:
 Issue #1
 Issue #2
