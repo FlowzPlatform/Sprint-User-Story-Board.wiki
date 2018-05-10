@@ -1,7 +1,3 @@
-Please find attached:
-
-
-
 
 
 Release Date:
