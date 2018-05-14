@@ -14,5 +14,7 @@ Add VueJs Search component based on elastic search.
   - raings
 - All the filter components should be VueJs components, which will be added from webbuilder
 - Prepare required VueJs component for all components.
-- All filter data should be filled using vid  
- 
+- All filter data should be filled using *vid*. Get vid from project-settings.
+- On search page top, add text field for entering any random text. This will search inside products for given input.
+- On selction of different filters, apply all values for given records from elastic-search
+- Display fetched records on search page listing
