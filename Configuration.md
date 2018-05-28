@@ -1,1 +1,1 @@
-![Ima](/home/software/Pictures/Screenshot from 2017-09-19 14-42-37.png)Website Config
+![img](http://res.cloudinary.com/flowz/image/upload/v1527513669/websites/images/Screenshot_from_2018-05-28_18-38-29.png)Website Config
