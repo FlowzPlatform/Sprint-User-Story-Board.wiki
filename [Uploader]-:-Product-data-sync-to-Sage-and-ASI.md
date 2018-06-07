@@ -9,6 +9,10 @@ Supplier should be able to sync his product data on ASI and SAGE portal
 * supplier can sync as below wire-frame
 ![Sync Data](https://res.cloudinary.com/flowz/raw/upload/v1522749556/product-doc/Sync-to-ASI-SAGE.png)
 
+## ***Use cases***
+* After data GO live, latest data will be sync with with ASI/SAGE based on selection
+* Multiple credentials selection available
+* In case of any failure, resync available with multi credentials
 
 ## ***Development Part***
 * Implement ASI worker and SAGE worker.
