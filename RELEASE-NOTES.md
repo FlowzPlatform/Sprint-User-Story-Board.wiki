@@ -39,7 +39,7 @@ Issue #2
 
 
 Fixes and Improvements:
-Issue #1 [issue #61](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/61)
+[Issue #61](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/61)
 
 New Enhancements:
 * Introduced **Image Library** feature, [issue #51](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/51)
