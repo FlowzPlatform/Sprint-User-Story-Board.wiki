@@ -1,0 +1,2 @@
+- Admin should be able to enter Faq question/answers.
+- All the question/answers should be listed under "Faq" menu.
