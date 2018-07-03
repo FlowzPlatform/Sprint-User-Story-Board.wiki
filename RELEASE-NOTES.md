@@ -42,20 +42,15 @@ Fixes and Improvements:
 Issue #1 [issue #61](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/61)
 
 New Enhancements:
-Feature #1 
-Introduced *Image Library* feature, Issue Link : [issue #51](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/51)
+* Introduced **Image Library** feature, [issue #51](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/51)
 
-Feature #2
-Introduced *MetalSmith Publish through Jobqueue* feature, Issue Link : [issue #78](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/78)
+* Introduced **MetalSmith Publish through Jobqueue** feature, Issue Link : [issue #78](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/78)
 
-Feature #3
-Introduced *Integrate New Template* feature, Issue Link : [issue #97](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/97)
+* Introduced **Integrate New Template** feature, Issue Link : [issue #97](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/97)
 
-Feature #4
-Introduced *Vue Search* feature, Issue Link : [issue #52](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/52)
+* Introduced **Vue Search** feature, Issue Link : [issue #52](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/52)
 
-Feature #5
-Introduced *Website templates* feature, Issue Link : [issue #83](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/83)
+* Introduced **Website templates** feature, Issue Link : [issue #83](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/83)
 
 
 Known Issues:
