@@ -119,9 +119,27 @@ Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
 New Enhancements:
-Feature #1
-Introduced <Feature name> feature, <Detail of the Feature and how to use it>
-Feature #2
+
+## #CRM & ACCOUNTING
+
+Fixes and Improvements:
+
+
+New Enhancements:
+
+* Introduced **Purchase Order Generate/List/Edit/View** feature, 
+  - [Issue #53](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/53)
+  - [Issue #67](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/67)
+  - [Issue #68](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/68)
+  - [Issue #69](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/69)
+  - [Issue #70](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/70)
+  - [Issue #71](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/71)
+  - [Issue #72](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/72)
+  - [Issue #73](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/73)
+  - [Issue #76](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/76)
+  - [Issue #77](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/77)
+
+
 
 Known Issues:
 Issue #1
