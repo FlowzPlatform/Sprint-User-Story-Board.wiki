@@ -80,9 +80,17 @@ Issue with product data import is resolved. <Further detail if any>
 Issue #2
 
 New Enhancements:
-Feature #1
-Introduced <Feature name> feature, <Detail of the Feature and how to use it>
-Feature #2
+
+* Introduced **Banner Management** feature, [issue #4](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/4)
+
+* Introduced **Tax Management** feature, [issue #10](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/10)
+
+* Introduced **Promo Standard API Integration** feature, [issue #66](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/66)
+
+* Introduced **PDM data sync to ASI, SAGE** feature, [issue #66](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/63)
+
+* Introduced **Add color swatch for website** feature, [issue #10](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/59)
+
 
 Known Issues:
 Issue #1
