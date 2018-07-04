@@ -91,7 +91,7 @@ New Enhancements:
 
 * Introduced **Add color swatch for website** feature, [issue #10](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/59)
 
-* Introduced **AProduct Detail Page Summary Section Functionality
+* Introduced **Product Detail Page Summary Section Functionality
 ** feature, [issue #10](https://github.com/FlowzPlatform/Sprint-User-Story-Board/issues/42)
 
 Known Issues:
