@@ -1,2 +1,18 @@
 - Admin should be able to enter Faq question/answers.
 - All the question/answers should be listed under "Faq" menu.
+
+- In the Left Menu section, add a new menu "FAQ"
+- On clicking of the given menu, all the questions should be displayed in tabular format.
+- There should be pagination available. Dont show all the questions on single page.
+- All the questions should have following links available.
+  - Edit
+  - Disable
+  - Delete
+- There should be one button "New" at top right to add new question/answer.
+- On clcking, "New", a form to add new question/answer should open. Form should have following fields :
+  - Question (Text field)
+  - Answer (text-editor)
+  - Toggle button (Enable/Disable)
+- Implement FAQ api to save/retrieve data
+- Provide filter feature to search on listing based on given text from any question.
+- Toggling(or Enable/Disable) should be done within listing only.
