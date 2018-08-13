@@ -9,7 +9,9 @@
 * Admin can apply discount flat($) or percentage(%) .
 * Coupon code can be created for minimum amount. Discount shold be less than minimum amount.
 ![](https://res.cloudinary.com/flowz/image/upload/v1534137247/websites/images/Coupon_Code_Admin_Section.jpg)
- 
+
+![](https://res.cloudinary.com/flowz/image/upload/v1534140586/websites/images/Create_Coupon.png)
+
 ### Front Section
 
 *After add to cart end user can apply coupon . If coupon is valid, not expired, and not already used, coupon discount will apply to total of product excluding tax. If order is placed successfully then coupon usage is incremented.
