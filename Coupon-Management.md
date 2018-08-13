@@ -4,9 +4,10 @@
 * Admin should not be able to create same Coupon code for website. 
 * Coupon code have two category. 1) General 2) mapped.
   Any user of website can use coupon code which is created using General category. Users that are mapped with that coupon code can use coupon code which is created using mapped category. Not all users of that website can use mapped coupon code.
-* Users can use coupon code only one time.
 * For mapped category in coupon code , send mail to all mapped users with coupon code from admin.
-
+* Users can use coupon code only one time.
+* Admin can apply discount flat($) or percentage(%) .
+* Coupon code can be created for minimum amount. Discount shold be less than minimum amount.
 ![](https://res.cloudinary.com/flowz/image/upload/v1534137247/websites/images/Coupon_Code_Admin_Section.jpg)
  
 ### Front Section
