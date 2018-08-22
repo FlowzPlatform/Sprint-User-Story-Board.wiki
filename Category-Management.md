@@ -7,7 +7,7 @@ Admin can manage categories , can edit their information, view list of categorie
 * Products will be mapped at the last level.
 
 **Post Conditions:**
-New updated/activated/deactivated category should be reflected on the website under categories tree.
+ Updated/activated/deactivated category should be reflected on the website under categories tree.
 
 
 **Acceptance Criteria:**
