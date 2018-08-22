@@ -11,3 +11,14 @@ New updated/activated/deactivated category should be reflected on the website un
 
 
 **Acceptance Criteria:**
+* supplier will decided from Master category which category should be the parent and which should be the child.
+* Admin should able to edit/activate/deactivate categories.
+* Any category which is edited should be reflected on the website.
+* Any category which is deactivated should be removed from the website.
+* 
+
+**Assumptions:**
+* There will be no product mapped to the parent level of categories. Means products will be mapped to the last level of category. (This will be covered under product management)
+* If category is deactivated, then it will not be seen on Front-end category tree. But it will not have any impact on the products within that category.
+
+
