@@ -1,0 +1,1 @@
+Admin can Login and manage categories , can edit their information, view list of categories.
