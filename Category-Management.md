@@ -21,4 +21,4 @@ Admin can manage categories , can edit their information, view list of categorie
 * There will be no product mapped to the parent level of categories. Means products will be mapped to the last level of category. (This will be covered under product management)
 * If category is deactivated, then it will not be seen on Front-end category tree. But it will not have any impact on the products within that category.
 
-
+* 
